@@ -3,5 +3,6 @@ class Main {
 
     public static void main(String[] args) {
         System.out.println("[dev] " + MESSAGE);
+        System.out.println("Верхний регистр: " + MESSAGE.toUpperCase(java.util.Locale.ROOT));
     }
 }
