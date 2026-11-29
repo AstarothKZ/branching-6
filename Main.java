@@ -2,6 +2,6 @@ class Main {
     private static final String MESSAGE = "Это добавлено в ветке dev";
 
     public static void main(String[] args) {
-        System.out.println(MESSAGE);
+        System.out.println("[dev] " + MESSAGE);
     }
 }
